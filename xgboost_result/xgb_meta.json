@@ -1,0 +1,11 @@
+{
+  "feature_cols": [
+    "Number of Fans",
+    "Video Release Time",
+    "Video Length"
+  ],
+  "target_col": "Number of Likes",
+  "use_log_x": false,
+  "use_log_y": true,
+  "notes": "X = log1p(X_raw) if use_log_x; y = log1p(likes); output likes = expm1(pred_y)"
+}
